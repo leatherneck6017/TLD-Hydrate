@@ -1,5 +1,7 @@
 # Hydrate!
 
+<img width="960" height="540" alt="Hydrate!" src="imgs/Hydrate-thumbnail.png" />
+
 Hydrate! adds a DRINK WATER hotkey, plus a yellow line at the top of the screen after you drink that shows how much potable water is still in your pack, like `POTABLE WATER LEFT: 1.25 L`. Units follow the game's liters/gallons formatting, the same way the DRANK amount does, and the line fades out on its own after a few seconds.
 
 The line shows up after any water drink: potable or non-potable, from your inventory, the radial, a bottle, or a pot. The number is always how much potable water you have left. There's an optional setting if you'd also like to see non-potable remaining. It's drawn in front of other HUD mods such as Froz's HUD, and it uses the same game font as the DRANK banner.
@@ -45,7 +47,7 @@ Open OPTIONS > MOD SETTINGS > HYDRATE!. Settings are saved in `Mods/Hydrate/Hydr
 
 - SHOW REMAINING WATER (default on): shows the remaining-water line at the top center of the screen after you drink. Turn it off to hide the label without uninstalling the mod.
 - SHOW NON-POTABLE WATER (default off): also shows how much non-potable water you have left, on a second line.
-- DEBUG LOG (default on): writes drink and label diagnostics to the MelonLoader log. Leave this on if the line doesn't appear, and include `MelonLoader/Latest.log` when you report it.
+- DEBUG LOG (default off): writes drink and label diagnostics to the MelonLoader log. Turn this on if the line doesn't appear, and include `MelonLoader/Latest.log` when you report it.
 - DRINK KEY (default unbound): drinks potable water from your pack, the same way using water from inventory does. Leave it unbound if you don't want a hotkey. If the key is already used by a vanilla action or by ExtraHotkeysReborn's Drink Water bind, you'll get a log warning (and a brief `DRINK KEY ALREADY BOUND` HUD message in-game). The check runs when the game loads and when you confirm settings.
 
 ## Credits
@@ -64,7 +66,7 @@ Open OPTIONS > MOD SETTINGS > HYDRATE!. Settings are saved in `Mods/Hydrate/Hydr
 
 ## Issues
 
-If you encounter any, please report them on the [GitHub Issues](https://github.com/leatherneck6017/Hydrate/issues) page or contact me directly on the [TLD Modding Discord](https://discord.gg/tldmodding) (@leatherneck6017).
+If you encounter any, please report them on the [GitHub Issues](https://github.com/leatherneck6017/TLD-Hydrate/issues) page or contact me directly on the [TLD Modding Discord](https://discord.gg/tldmodding) (@leatherneck6017).
 
 ## AI Disclaimer
 
