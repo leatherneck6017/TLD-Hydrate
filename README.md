@@ -1,5 +1,8 @@
 # Hydrate!
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-Hydrate/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-Hydrate/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-Hydrate/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-Hydrate/releases/latest)
+
 <img width="960" height="540" alt="Hydrate!" src="imgs/Hydrate-thumbnail.png" />
 
 Hydrate! adds a DRINK WATER hotkey, plus a yellow line at the top of the screen after you drink that shows how much potable water is still in your pack, like `POTABLE WATER LEFT: 1.25 L`. Units follow the game's liters/gallons formatting, the same way the DRANK amount does, and the line fades out on its own after a few seconds.
