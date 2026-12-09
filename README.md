@@ -23,7 +23,7 @@ The DRINK WATER hotkey is unbound by default. It isn't a vanilla keybind; ExtraH
 
 ## Requirements
 
-- The Long Dark v2.60
+- The Long Dark (tested on v2.61)
 - MelonLoader 0.7.2
 - [ModSettings](https://github.com/DigitalzombieTLD/ModSettings)
 
