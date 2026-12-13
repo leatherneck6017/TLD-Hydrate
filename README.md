@@ -7,6 +7,8 @@
 
 Hydrate! adds a DRINK WATER hotkey, plus a yellow line at the top of the screen after you drink that shows how much potable water is still in your pack, like `POTABLE WATER LEFT: 1.25 L`. Units follow the game's liters/gallons formatting, the same way the DRANK amount does, and the line fades out on its own after a few seconds.
 
+Check out [Lithar's showcase video](https://www.youtube.com/watch?v=ar4p1nENnVQ) to see it in action.
+
 The line shows up after any water drink: potable or non-potable, from your inventory, the radial, a bottle, or a pot. The number is always how much potable water you have left. There's an optional setting if you'd also like to see non-potable remaining. It's drawn in front of other HUD mods such as Froz's HUD, and it uses the same game font as the DRANK banner.
 
 The DRINK WATER hotkey is unbound by default. It isn't a vanilla keybind; ExtraHotkeysReborn added one, and this does the same thing: drink potable water from your pack, in the amount vanilla would give you from inventory. If the key you pick is already used by the game or by ExtraHotkeysReborn's Drink Water bind, Hydrate! writes a warning to the log and briefly shows `DRINK KEY ALREADY BOUND` on the HUD.
